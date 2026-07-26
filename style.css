@@ -1,0 +1,518 @@
+/* ========================= */
+/* CONFIGURACIÓN GENERAL */
+/* ========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:#050816;
+
+    color:white;
+
+    overflow-x:hidden;
+
+    text-align:center;
+
+}
+
+/* ========================= */
+/* OCULTAR SECCIONES */
+/* ========================= */
+
+.oculto{
+    display:none;
+}
+
+/* ========================= */
+/* FONDO */
+/* ========================= */
+
+.estrellas{
+
+    position:fixed;
+
+    inset:0;
+
+    background-image:
+    radial-gradient(white 1px, transparent 1px);
+
+    background-size:40px 40px;
+
+    opacity:.35;
+
+    z-index:-2;
+
+}
+
+.corazones{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    z-index:-1;
+
+}
+
+/* ========================= */
+/* LUNA */
+/* ========================= */
+
+.luna{
+
+    width:140px;
+
+    height:140px;
+
+    background:white;
+
+    border-radius:50%;
+
+    margin:40px auto;
+
+    box-shadow:
+    0 0 40px white,
+    0 0 80px #87cefa;
+
+}
+
+/* ========================= */
+/* SECCIONES */
+/* ========================= */
+
+section{
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px 20px;
+
+}
+
+/* ========================= */
+/* TITULOS */
+/* ========================= */
+
+h1{
+
+    font-size:50px;
+
+    margin-bottom:20px;
+
+    color:#ff7eb6;
+
+}
+
+h2{
+
+    margin:20px 0;
+
+    font-size:30px;
+
+}
+
+p{
+
+    max-width:700px;
+
+    line-height:1.8;
+
+    font-size:20px;
+
+}
+
+/* ========================= */
+/* BOTONES */
+/* ========================= */
+
+button{
+
+    margin-top:40px;
+
+    padding:16px 40px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#ff5d9e;
+
+    color:white;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:scale(1.08);
+
+    background:#ff3d86;
+
+}
+
+/* ========================= */
+/* FOTOS */
+/* ========================= */
+
+.foto{
+
+    width:360px;
+
+    background:white;
+
+    color:#222;
+
+    border-radius:20px;
+
+    padding:18px;
+
+    margin:35px 0;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+
+}
+
+.foto img{
+
+    width:100%;
+
+    border-radius:15px;
+
+}
+
+.foto h2{
+
+    color:#ff4f8b;
+
+}
+
+.foto p{
+
+    font-size:17px;
+
+    margin-top:15px;
+
+}/* ========================= */
+/* CARTA */
+/* ========================= */
+
+.sobre{
+
+    position:relative;
+
+    width:320px;
+
+    height:220px;
+
+    cursor:pointer;
+
+    margin-top:40px;
+
+}
+
+.base{
+
+    width:100%;
+
+    height:100%;
+
+    background:#ff6b9d;
+
+    border-radius:0 0 15px 15px;
+
+}
+
+.tapa{
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:110px;
+
+    background:#ff4f8b;
+
+    clip-path:polygon(0 0,100% 0,50% 100%);
+
+    transform-origin:top;
+
+    transition:1s;
+
+}
+
+.sobre.abierto .tapa{
+
+    transform:rotateX(180deg);
+
+}
+
+.papel{
+
+    position:fixed;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    width:700px;
+
+    max-width:90%;
+
+    max-height:80vh;
+
+    overflow-y:auto;
+
+    background:white;
+
+    color:#222;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    box-shadow:0 0 40px rgba(0,0,0,.5);
+
+    z-index:999;
+
+}
+
+.papel h2{
+
+    color:#ff4f8b;
+
+    margin-bottom:20px;
+
+}
+
+#textoCarta{
+
+    text-align:left;
+
+    line-height:1.9;
+
+    font-size:18px;
+
+}
+
+/* ========================= */
+/* CORAZÓN */
+/* ========================= */
+
+.corazon{
+
+    font-size:100px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    user-select:none;
+
+}
+
+.corazon:hover{
+
+    transform:scale(1.15);
+
+}
+
+/* ========================= */
+/* CONTADOR */
+/* ========================= */
+
+.contador{
+
+    display:flex;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    margin-top:40px;
+
+}
+
+.caja{
+
+    width:130px;
+
+    background:white;
+
+    color:#222;
+
+    padding:20px;
+
+    border-radius:15px;
+
+}
+
+.caja span{
+
+    font-size:45px;
+
+    font-weight:bold;
+
+    color:#ff4f8b;
+
+}
+
+/* ========================= */
+/* JUEGO */
+/* ========================= */
+
+.regalos{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+    margin-top:40px;
+
+}
+
+.regalos button{
+
+    font-size:60px;
+
+    padding:25px;
+
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:700px){
+
+    h1{
+
+        font-size:34px;
+
+    }
+
+    h2{
+
+        font-size:24px;
+
+    }
+
+    p{
+
+        font-size:18px;
+
+    }
+
+    .foto{
+
+        width:95%;
+
+    }
+
+    .contador{
+
+        gap:15px;
+
+    }
+
+    .caja{
+
+        width:100px;
+
+    }
+
+    .caja span{
+
+        font-size:34px;
+
+    }
+
+}/* ========================= */
+/* CELULARES */
+/* ========================= */
+
+@media screen and (max-width:768px){
+
+    h1{
+        font-size:32px;
+    }
+
+    h2{
+        font-size:22px;
+    }
+
+    p{
+        font-size:17px;
+        width:90%;
+    }
+
+    .foto{
+        width:95%;
+    }
+
+    .foto img{
+        width:100%;
+        height:auto;
+    }
+
+    .contador{
+        display:grid;
+        grid-template-columns:repeat(2,1fr);
+        gap:15px;
+    }
+
+    .caja{
+        width:100%;
+    }
+
+    .papel{
+        width:95%;
+        height:80%;
+        padding:20px;
+    }
+
+    .sobre{
+        width:250px;
+        height:170px;
+    }
+
+    button{
+        width:90%;
+        max-width:300px;
+    }
+
+}

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Para Juliana ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- Música -->
+<audio id="musica" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Fondo -->
+<div class="estrellas"></div>
+<div class="corazones"></div>
+
+<!-- ========================= -->
+<!-- INICIO -->
+<!-- ========================= -->
+
+<section id="inicio">
+
+    <div class="luna"></div>
+
+    <h1>Para Juliana ❤️</h1>
+
+    <h2>Mi persona favorita</h2>
+
+    <p>
+
+        Si estás viendo esto...
+
+        <br><br>
+
+        Es porque quería hacerte un regalo diferente.
+
+        <br><br>
+
+        No compré flores...
+
+        <br>
+
+        No compré chocolates...
+
+        <br><br>
+
+        Preferí hacer algo con mi tiempo,
+
+        porque tú vales mucho más que cualquier regalo.
+
+    </p>
+
+    <button onclick="empezar()">
+
+        🎁 Abrir regalo
+
+    </button>
+
+</section>
+
+<!-- ========================= -->
+<!-- HISTORIA -->
+<!-- ========================= -->
+
+<section id="historia" class="oculto">
+
+    <h1>Nuestra Historia ❤️</h1>
+
+    <div class="foto">
+
+        <img src="img/foto1.jpg" alt="Foto 1">
+
+        <h2>Todo comenzó...</h2>
+
+        <p>
+
+            Nunca imaginé que una persona
+            llegaría a ser tan importante para mí.
+
+        </p>
+
+    </div>
+
+    <div class="foto">
+
+        <img src="img/foto2.jpg" alt="Foto 2">
+
+        <h2>Nuestros momentos</h2>
+
+        <p>
+
+            Cada risa,
+            cada llamada,
+            cada momento contigo
+            se convirtió en un recuerdo especial.
+
+        </p>
+
+    </div>
+
+    <div class="foto">
+
+        <img src="img/foto3.jpg" alt="Foto 3">
+
+        <h2>Lo mejor está por venir</h2>
+
+        <p>
+
+            Esta historia apenas comienza...
+            y quiero seguir escribiéndola contigo.
+
+        </p>
+
+    </div>
+
+    <button onclick="mostrarCarta()">
+
+        💌 Continuar
+
+    </button>
+
+</section>
+
+<!-- ========================= -->
+<!-- CARTA -->
+<!-- ========================= -->
+
+<section id="carta" class="oculto">
+
+    <h1>💌 Una carta para ti</h1>
+
+    <div class="sobre" onclick="abrirCarta()">
+
+        <div class="tapa"></div>
+
+        <div class="base"></div>
+
+    </div>
+
+    <div id="papel" class="papel oculto">
+
+        <h2>Mi Juli ❤️</h2>
+
+        <p id="textoCarta"></p>
+
+        <button onclick="mostrarRazones()">
+
+            Continuar ❤️
+
+        </button>
+
+    </div>
+
+</section><!-- ========================= -->
+<!-- RAZONES -->
+<!-- ========================= -->
+
+<section id="razones" class="oculto">
+
+    <h1>❤️ 20 razones por las que te amo</h1>
+
+    <p class="subtitulo">
+        Presiona el corazón ❤️
+    </p>
+
+    <div class="corazon" onclick="mostrarRazon()">
+        ❤️
+    </div>
+
+    <h2 id="razon">
+        Porque eres mi persona favorita.
+    </h2>
+
+    <button onclick="mostrarContador()">
+        ⏳ Continuar
+    </button>
+
+</section>
+
+<!-- ========================= -->
+<!-- CONTADOR -->
+<!-- ========================= -->
+
+<section id="contador" class="oculto">
+
+    <h1>⏳ Nuestro tiempo juntos</h1>
+
+    <div class="contador">
+
+        <div class="caja">
+            <span id="dias">0</span>
+            <p>Días</p>
+        </div>
+
+        <div class="caja">
+            <span id="horas">0</span>
+            <p>Horas</p>
+        </div>
+
+        <div class="caja">
+            <span id="minutos">0</span>
+            <p>Minutos</p>
+        </div>
+
+        <div class="caja">
+            <span id="segundos">0</span>
+            <p>Segundos</p>
+        </div>
+
+    </div>
+
+    <button onclick="mostrarJuego()">
+        🎁 Continuar
+    </button>
+
+</section>
+
+<!-- ========================= -->
+<!-- JUEGO -->
+<!-- ========================= -->
+
+<section id="juego" class="oculto">
+
+    <h1>🎁 Encuentra el regalo</h1>
+
+    <p>
+        Solo uno de estos regalos tiene el premio ❤️
+    </p>
+
+    <div class="regalos">
+
+        <button onclick="perdiste()">🎁</button>
+
+        <button onclick="ganaste()">🎁</button>
+
+        <button onclick="perdiste()">🎁</button>
+
+        <button onclick="perdiste()">🎁</button>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- FINAL -->
+<!-- ========================= -->
+
+<section id="final" class="oculto">
+
+    <h1>❤️ Feliz aniversario ❤️</h1>
+
+    <p>
+
+        Gracias por aparecer en mi vida.
+
+        <br><br>
+
+        Gracias por hacerme feliz.
+
+        <br><br>
+
+        Gracias por confiar en mí.
+
+        <br><br>
+
+        Gracias por compartir tantos momentos conmigo.
+
+        <br><br>
+
+        Quiero seguir creciendo contigo,
+
+        seguir viendo anime contigo,
+
+        seguir riéndome contigo,
+
+        y crear muchísimos recuerdos más.
+
+        <br><br>
+
+        Siempre voy a elegirte.
+
+        <br><br>
+
+        Te amo muchísimo ❤️
+
+        <br><br>
+
+        Con amor...
+
+        <br><br>
+
+        Killyan ❤️
+
+    </p>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
